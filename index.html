@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varun Rangu portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a Generative AI engineer, with a hero section, a Java-to-AI career journey, timeline, project highlights, skills, certifications and contact details. Black tech-themed design with a round portrait beside the name with a faint grid, code snippets and an illustrated agent-workflow graphic. Also known as a developer portfolio, online resume or personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--navy:#000;--deep:rgba(10,12,20,.72);--panel:rgba(16,19,32,.88);--line:#232842;--ink:#eef1ff;--soft:#aab2d4;--blue:#4c63ff;--teal:#4fc1c6;--acc:#a78bfa;--red:#e8452c;--java:#f89820}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;background:#000}
+body{margin:0;background:#000;color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;position:relative}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+ radial-gradient(circle at 15% 10%,rgba(76,99,255,.18),transparent 40%),
+ radial-gradient(circle at 85% 70%,rgba(79,193,198,.12),transparent 45%),
+ linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,
+ linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,#000}
+.bgcode{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;font:13px/1.9 ui-monospace,"SFMono-Regular",Menlo,monospace;color:rgba(120,140,255,.10);white-space:pre;padding:80px 4vw}
+.bgcode svg{position:absolute;right:-60px;top:120px;width:560px;opacity:.35}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:28px}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="bgcode" aria-hidden="true">@RestController
+public class ClaimsController {
+  @GetMapping("/providers/{id}")
+  public Provider get(@PathVariable Long id) { ... }
+}
+
+@app.post("/agent/run")
+async def run(req: AgentRequest):
+    docs = await retriever.search(req.query, k=5)
+    return await graph.ainvoke({"q": req.query, "ctx": docs})
+
+kubectl rollout status deploy/genai-api
+docker build -t llm-service:latest .
+<svg viewBox="0 0 400 400" fill="none" stroke="#4c63ff" stroke-width="2"><path d="M0 60h120l40 40h120l40-40h80M0 200h80l40-40h100l40 40h140M0 330h160l40-40h80l40 40h80M120 60v80M280 100v120M200 160v130"/><g fill="#4c63ff"><circle cx="120" cy="140" r="6"/><circle cx="280" cy="220" r="6"/><circle cx="200" cy="290" r="6"/><circle cx="160" cy="100" r="5"/><circle cx="360" cy="200" r="5"/></g></svg></div>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+nav .logo{font:800 20px "Red Hat Display",sans-serif;text-decoration:none;flex:none}
+nav .logo b{color:var(--teal)}
+nav .logo{display:flex;align-items:center;gap:10px}nav .logo img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+nav .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:8px;font-weight:500}
+nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--panel)}
+@media(max-width:640px){nav .links a.opt{display:none}}
+</style>
+<nav aria-label="Main"><div class="wrap">
+  <a class="logo" href="#top"><img src="photo.jpg" alt="">Varun<b>.</b></a>
+  <div class="links">
+    <a href="#about" class="opt">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#certs" class="opt">Certifications</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;background:rgba(79,193,198,.1);border:1px solid rgba(79,193,198,.35);color:var(--teal);padding:7px 14px;border-radius:99px;font-weight:600;font-size:14px;margin-top:22px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(79,193,198,.22);animation:pulse 2.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(79,193,198,0)}}
+.hero h1{font-size:clamp(44px,6.4vw,76px);font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.role{font:700 clamp(20px,2.4vw,26px) "Red Hat Display",sans-serif;color:var(--acc);margin:0 0 18px}
+.path{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 20px;font:700 clamp(16px,1.9vw,19px) "Red Hat Display",sans-serif}
+.path span{padding:6px 14px;border-radius:10px;border:1.5px solid}
+.path .j{color:var(--java);border-color:var(--java);background:rgba(248,152,32,.08)}
+.path .a{color:var(--teal);border-color:var(--teal);background:rgba(79,193,198,.08)}
+.path b{color:var(--soft)}
+.lead{color:var(--soft);font-size:17px;max-width:58ch;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:var(--panel);transition:transform .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px);border-color:var(--acc)}
+.btn.main{background:var(--acc);color:#0a0718;border-color:var(--acc)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.btn svg{width:18px;height:18px}
+.who{display:flex;align-items:center;gap:clamp(16px,3vw,28px);margin-bottom:22px}
+.frame{flex:none;width:clamp(104px,14vw,168px);aspect-ratio:1;border-radius:50%;}
+.frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:50%;background:#111}
+.who h1{margin-bottom:8px}.who .role{margin:0}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:440px;margin-inline:auto}}
+@media(max-width:480px){.who{flex-direction:column;align-items:flex-start}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <div class="who">
+      <div class="frame"><img src="photo.jpg" alt="Portrait of Varun Rangu" width="720" height="720"></div>
+      <div>
+        <h1>Varun Rangu</h1>
+        <p class="role">Generative AI Engineer @ Mutual of Omaha</p>
+      </div>
+    </div>
+    <div class="path"><span class="j">Java full stack</span><b>→</b><span class="a">Python · FastAPI · Gen AI</span></div>
+    <p class="lead">A Java full-stack engineer at heart: Java, Spring Boot, microservices and React for banking, retail and healthcare. Today I build on that foundation with Python and FastAPI, delivering AI agents, RAG and LLM features in production.</p>
+    <div class="cta">
+      <a class="btn main" href="mailto:varunrangu00@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/varunnr7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.33-1.95 2.7V21h-4z"/></svg>LinkedIn</a>
+      <a class="btn" href="#experience">See my work</a>
+    </div>
+    <span class="status"><i></i>Open to Gen AI Engineer, AI Engineer, LLM Engineer &amp; Full Stack Developer roles</span>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 520 440">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#4fc1c6"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16182a"/><stop offset="1" stop-color="#0b0c16"/></linearGradient>
+      </defs>
+      <circle cx="260" cy="220" r="200" fill="#0e1020" opacity=".8"/>
+      <circle cx="260" cy="220" r="140" fill="none" stroke="#2a2f52" stroke-dasharray="4 8"/>
+      <g stroke="#4fc1c6" stroke-width="2.5" fill="none" opacity=".75">
+        <path d="M260 220 C200 160 150 110 110 92"/><path d="M260 220 C330 150 380 110 412 92"/>
+        <path d="M260 220 C170 240 120 270 96 300"/><path d="M260 220 C350 250 400 280 424 306"/>
+        <path d="M260 220 L260 360" stroke="#f89820"/>
+      </g>
+      <g font-family="Red Hat Display, sans-serif" font-weight="700" font-size="15" text-anchor="middle">
+        <rect x="40" y="62" width="140" height="58" rx="14" fill="url(#g2)" stroke="#a78bfa" stroke-width="1.5"/><text x="110" y="97" fill="#eef1ff">LangGraph</text>
+        <rect x="342" y="62" width="140" height="58" rx="14" fill="url(#g2)" stroke="#a78bfa" stroke-width="1.5"/><text x="412" y="97" fill="#eef1ff">MCP tools</text>
+        <rect x="26" y="272" width="140" height="58" rx="14" fill="url(#g2)" stroke="#a78bfa" stroke-width="1.5"/><text x="96" y="307" fill="#eef1ff">RAG + vectors</text>
+        <rect x="354" y="278" width="140" height="58" rx="14" fill="url(#g2)" stroke="#a78bfa" stroke-width="1.5"/><text x="424" y="313" fill="#eef1ff">FastAPI</text>
+        <rect x="160" y="356" width="200" height="56" rx="14" fill="#f89820"/><text x="260" y="390" fill="#000">Java · Spring Boot</text>
+      </g>
+      <circle cx="260" cy="220" r="66" fill="url(#g1)"/>
+      <path d="M210 196 a66 66 0 0 1 90 -32" stroke="#fff" stroke-opacity=".45" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <text x="260" y="214" text-anchor="middle" font-family="Red Hat Display, sans-serif" font-weight="800" font-size="26" fill="#0a0718">LLM</text>
+      <text x="260" y="240" text-anchor="middle" font-family="Red Hat Text, sans-serif" font-weight="700" font-size="13" fill="#0a0718">agent core</text>
+      <circle cx="160" cy="132" r="5" fill="#a78bfa"/><circle cx="356" cy="150" r="5" fill="#f89820"/><circle cx="168" cy="262" r="5" fill="#a78bfa"/>
+    </svg>
+  </div>
+</div></header>
+
+<style>
+.stats{background:var(--deep);border-block:1px solid var(--line);padding-block:30px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stat b{display:block;font:800 clamp(32px,4vw,46px) "Red Hat Display",sans-serif;color:var(--teal);line-height:1}
+.stat span{color:var(--soft);font-size:15px}
+@media(max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats band" aria-label="Highlights"><div class="wrap">
+  <div class="stat"><b>7+</b><span>years building enterprise apps</span></div>
+  <div class="stat"><b style="color:var(--java)">2018</b><span>shipping Java in production since</span></div>
+  <div class="stat"><b>3</b><span>professional certifications</span></div>
+  <div class="stat"><b>4</b><span>industries: banking, retail, healthcare &amp; insurance</span></div>
+</div></section>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+#about p{color:var(--soft);font-size:17px;margin:0 0 16px;max-width:62ch}
+.bring{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.bring li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.bring li svg{width:26px;height:26px;color:var(--acc)}
+.bring strong{display:block;font-family:"Red Hat Display",sans-serif;font-size:17px}
+.bring span{color:var(--soft);font-size:15px}
+@media(max-width:860px){#about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="band"><div class="wrap">
+  <div>
+    <h2>Java full-stack roots, now building AI that works in production</h2>
+    <p>My core is Java full-stack engineering: Spring Boot microservices, REST APIs, event-driven systems with Kafka and message queues, and React and Vue front ends, across banking, retail, healthcare and insurance. That background is why my AI work is built like enterprise software: secure, tested and deployable.</p>
+    <p> I take LLM features from prototype to production: the model and retrieval layer, the APIs around it, the interface people use, and the cloud deployment that keeps it secure and cost-efficient.</p>
+    <p>If you're building AI products that need to work reliably in production, let's connect.</p>
+  </div>
+  <ul class="bring" id="bring"></ul>
+</div></section>
+
+<style>
+#journey{background:var(--deep);border-block:1px solid var(--line)}
+#journey .intro{color:var(--soft);font-size:17px;max-width:64ch;margin:-12px 0 32px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:19px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--java),var(--java) 35%,var(--teal) 80%)}
+.step{position:relative;padding-top:48px}
+.step::before{content:"";position:absolute;top:10px;left:0;width:22px;height:22px;border-radius:50%;background:#000;border:4px solid var(--c)}
+.step .y{font:800 22px "Red Hat Display",sans-serif;color:var(--c)}
+.step h3{font-size:18px;margin:4px 0 6px}
+.step p{margin:0 0 10px;color:var(--soft);font-size:15px}
+.mix{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--line)}
+.mix i{display:block}
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:28px;color:var(--soft);font-size:14px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:14px;height:8px;border-radius:3px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:0}.steps::before{left:9px;right:auto;top:0;bottom:0;width:4px;height:auto;background:linear-gradient(var(--java),var(--java) 40%,var(--teal) 85%)}.step{padding:0 0 26px 40px}.step::before{top:2px}}
+</style>
+<section id="journey" class="band"><div class="wrap">
+  <h2>From Java full stack to Gen AI</h2>
+  <p class="intro">Every role built on the one before it. Java and Spring Boot are still the base; Python, FastAPI and LLMs grew on top of it as the work moved from data to machine learning to AI agents.</p>
+  <div class="steps" id="steps"></div>
+  <div class="legend"><span><i style="background:var(--java)"></i>Java full stack</span><span><i style="background:var(--blue)"></i>Data &amp; ML</span><span><i style="background:var(--teal)"></i>Python, FastAPI &amp; Gen AI</span></div>
+</div></section>
+
+<style>
+#experience{background:transparent}
+.tl{display:grid;gap:6px;margin-bottom:40px}
+.tl-row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;font-size:14px}
+.tl-row span{color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-track{position:relative;height:22px;background:var(--panel);border-radius:6px}
+.tl-bar{position:absolute;top:0;bottom:0;border-radius:6px}
+.tl-axis{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;font-size:13px;color:var(--soft)}
+.tl-axis div{display:flex;justify-content:space-between}
+@media(max-width:560px){.tl-row,.tl-axis{grid-template-columns:96px minmax(0,1fr)}}
+.jobs{display:grid;gap:18px}
+.job{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(16px,3vw,36px)}
+.job{transition:border-color .2s,box-shadow .2s}.job:hover{border-color:#3a4170;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.job .co{font:800 22px "Red Hat Display",sans-serif;display:flex;align-items:center;gap:10px}
+.job .co i{width:12px;height:12px;border-radius:50%;flex:none}
+.job .meta{color:var(--soft);font-size:15px;margin-top:6px}
+.job .title{color:var(--acc);font-weight:600;margin-top:4px}
+.job .now{display:inline-block;margin-top:10px;background:var(--teal);color:var(--navy);font-weight:700;font-size:13px;padding:2px 10px;border-radius:99px}
+.job p{margin:0 0 12px;color:var(--soft)}
+.job ul{margin:0 0 14px;padding-left:20px;display:grid;gap:6px}
+.job h3{font-size:15px;color:var(--teal);margin:14px 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:99px;background:rgba(59,79,216,.22);border:1px solid #33429a}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience" class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl" id="tl" aria-label="Career timeline"></div>
+  <div class="jobs" id="jobs"></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.sk{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.sk{transition:border-color .2s,transform .2s}.sk:hover{border-color:var(--acc);transform:translateY(-2px)}
+.sk h3{font-size:19px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.sk h3 i{width:14px;height:14px;border-radius:4px}
+.top{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.top{gap:8px!important}.top span{font:700 14px "Red Hat Display",sans-serif;padding:6px 12px;border-radius:8px;background:rgba(167,139,250,.14);border:1px solid var(--acc);color:#d9ccff}
+.lbl{color:var(--soft);font-size:15px;margin:0 0 10px}
+</style>
+<section id="skills" class="band"><div class="wrap">
+  <h2>Skills &amp; tech stack</h2>
+  <p class="lbl">Top skills</p>
+  <div class="top"><span>Java</span><span>Spring Boot</span><span>Python</span><span>FastAPI</span><span>RAG</span><span>LangGraph</span><span>Azure OpenAI</span><span>Power Platform</span><span>Agent Framework</span><span>Copilot Studio</span></div>
+  <div class="skills" id="skills-grid"></div>
+</div></section>
+
+<style>
+#certs{background:var(--deep);border-block:1px solid var(--line);text-align:center}
+#certs .wrap{max-width:1040px}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:left}
+.cert{display:grid;justify-items:center;text-align:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px 20px;transition:transform .2s,border-color .2s}
+.cert:hover{transform:translateY(-3px);border-color:var(--acc)}
+.cert svg{width:56px;height:56px}
+.cert strong{font:700 18px/1.25 "Red Hat Display",sans-serif;display:block;margin-bottom:4px}
+.cert span{color:var(--soft);font-size:15px}
+.edu{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;margin-top:32px;padding:10px 18px;border:1px solid var(--line);border-radius:99px;font-size:15px;color:var(--soft)}
+.edu svg{width:18px;height:18px;color:var(--teal)}
+.edu b{color:var(--ink);font-weight:600}
+@media(max-width:820px){.certs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="certs" class="band"><div class="wrap">
+  <h2>Certifications</h2>
+  <div class="certs" id="certlist"></div>
+  <div class="edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><b>Bachelor's, Computer Science</b><span>Vaagdevi College of Engineering · 2014–2018</span></div>
+</div></section>
+
+<style>
+#contact{background:linear-gradient(160deg,rgba(76,99,255,.22),transparent 70%)}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+#contact h2{font-size:clamp(34px,5vw,52px);margin-bottom:14px}
+#contact .lead{margin-bottom:0}
+.cards{display:grid;gap:12px}
+.cc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.cc svg{width:24px;height:24px;color:var(--teal)}
+.cc small{display:block;color:var(--soft);font-size:13px}
+.cc a{text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.cc button{min-height:44px;min-width:72px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 14px "Red Hat Text",sans-serif;cursor:pointer}
+.cc button:hover{background:var(--line)}
+@media(max-width:820px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:#000;color:var(--soft);font-size:14px;padding:24px max(5vw,16px);text-align:center;border-top:1px solid var(--line)}
+</style>
+<section id="contact" class="band"><div class="wrap">
+  <div>
+    <h2>Let's build something reliable</h2>
+    <p class="lead">Open to Gen AI Engineer, AI Engineer, LLM Engineer and Full Stack Developer roles. Based in the United States.</p>
+  </div>
+  <div class="cards">
+    <div class="cc">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      <div><small>Email</small><a href="mailto:varunrangu00@gmail.com">varunrangu00@gmail.com</a></div>
+      <button type="button" data-copy="varunrangu00@gmail.com">Copy</button>
+    </div>
+    <div class="cc">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      <div><small>Phone</small><a href="tel:+15134281149">(513) 428-1149</a></div>
+      <button type="button" data-copy="+1 513 428 1149">Copy</button>
+    </div>
+    <div class="cc">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.33-1.95 2.7V21h-4z"/></svg>
+      <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/varunnr7" target="_blank" rel="noopener">linkedin.com/in/varunnr7</a></div>
+      <button type="button" data-copy="https://www.linkedin.com/in/varunnr7">Copy</button>
+    </div>
+  </div>
+</div></section>
+
+<footer>© 2026 Varun Rangu · Generative AI Engineer</footer>
+
+<script>
+{
+const C={moo:'#4fc1c6',c1:'#e8452c',sn:'#a78bfa',op:'#4c63ff',fk:'#f89820'};
+const steps=[
+  ['#f89820','2018','Java Developer','Flipkart: Java development on a large-scale e-commerce platform.',[['#f89820',100]]],
+  ['#f89820','2020','Java Full Stack Developer','Optum: Spring Boot microservices, REST APIs, React SPAs, SQL and NoSQL, MFA and encryption.',[['#f89820',100]]],
+  ['#f8b04a','2023','Full Stack Developer','SharkNinja: APIs and business logic over POS, pricing and inventory data for forecasting.',[['#f89820',70],['#4c63ff',30]]],
+  ['#4c63ff','2025','Full Stack AI Engineer','Capital One: Java, Spring Boot and Kafka services alongside Python and machine learning for anomaly detection.',[['#f89820',50],['#4c63ff',35],['#4fc1c6',15]]],
+  ['#4fc1c6','2026','Generative AI Engineer','Mutual of Omaha: LLM content assistance and AI asset enrichment, plus Python, FastAPI, RAG and agents.',[['#f89820',35],['#4fc1c6',65]]]
+];
+document.getElementById('steps').innerHTML=steps.map(([c,y,h,p,m])=>`<div class="step" style="--c:${c}"><div class="y">${y}</div><h3>${h}</h3><p>${p}</p><div class="mix" aria-hidden="true">${m.map(([mc,w])=>`<i style="background:${mc};width:${w}%"></i>`).join('')}</div></div>`).join('');
+const ico={
+  brain:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg>',
+  agent:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 13h.01M15 13h.01"/></svg>',
+  chat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
+  cloud:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.3A7 7 0 1 0 9 19h9a5 5 0 0 0 0-9z"/></svg>'
+};
+const bring=[
+  ['brain','LLMs & RAG','LangChain, LangGraph and vector databases for grounded, retrieval-augmented answers'],
+  ['agent','AI agents & agentic workflows','Tool calling and Model Context Protocol (MCP) integrations'],
+  ['chat','Prompt engineering & evaluation','LLM evaluation and integrating AI into existing enterprise systems'],
+  ['cloud','LLMOps','Scalable, secure, cost-efficient deployments with Docker, Kubernetes, serverless and CI/CD on AWS']
+];
+document.getElementById('bring').innerHTML=bring.map(([i,t,d])=>`<li>${ico[i]}<div><strong>${t}</strong><span>${d}</span></div></li>`).join('');
+
+const jobs=[
+  {k:'moo',co:'Mutual of Omaha',t:'Generative AI Engineer',d:'March 2026 – Present',loc:'Omaha, Nebraska',s:2026.17,e:2027,now:1,
+   p:'Generative AI engineer on Mondrian, a multi-tenant content management system that powers multiple digital properties. I bring Gen AI capabilities into the CMS while building and maintaining the platform.',
+   g:[['Gen AI',['Integrated LLM-powered content assistance into the CMS authoring experience, helping authors draft, summarize and rewrite web content faster.','Built AI-driven asset enrichment that generates tags, alt text and metadata for digital assets, improving searchability, accessibility and consistency across the DAM.','Developed APIs connecting LLM features to CMS workflows, with prompt engineering tuned for content quality and brand consistency.']],
+      ['CMS platform engineering',['Develop reusable templates and components across the CMS, wrapper applications, and shared content and presentation layers.','Enhance content authoring and preview so editors can create, review and publish across multiple sites.','Integrated the Tenovos DAM (Mabel) for centralized asset management, with CDN-based delivery.','Build and maintain REST APIs and MuleSoft integrations; support deployments with Docker and CI/CD.']]],
+   tags:['Generative AI','LLMs','Prompt Engineering','Java','PHP / Laravel','Vue.js','TypeScript','REST APIs','MuleSoft','Tenovos DAM','CDN','Docker','CI/CD']},
+  {k:'c1',co:'Capital One',t:'Full Stack AI Engineer',d:'April 2025 – March 2026',loc:'Supplier Self-Service Portal',s:2025.25,e:2026.17,
+   p:'Built AI-driven and data-focused solutions for enterprise banking applications around supplier onboarding, risk management, compliance and operational workflows.',
+   g:[['Highlights',['Used Python, machine learning and intelligent automation on supplier and financial data to identify patterns, detect anomalies and improve validation.','Worked with Java, Spring Boot, Node.js and REST API services, with Kafka for real-time event processing between systems.','Delivered data preparation, feature engineering, model integration, API-based AI services and monitoring, with attention to fraud and anomaly detection, regulatory compliance, explainability and auditability.','Owned CI/CD pipelines, vulnerability remediation, logging and production deployments in cloud environments.']]],
+   tags:['Python','Machine Learning','Java','Spring Boot','Node.js','Kafka','REST APIs','CI/CD','Cloud']},
+  {k:'sn',co:'SharkNinja',t:'Full Stack Developer',d:'August 2023 – April 2025',loc:'Needham, Massachusetts',s:2023.58,e:2025.25,
+   p:'Worked on Sales Forecast Optimization (SFO), a large-scale retail planning platform used by teams across the US, UK and EU for forecasting, pricing, promotion and inventory decisions.',
+   g:[['Highlights',['Developed APIs and business logic for data transformation, aggregation and validation using sales history, POS, shipment, warehouse and retail calendar data.','Built pricing intelligence covering MSRP, floor and promotional pricing, VAT, Eco Tax, regional rules and customer-specific lag calculations.','Built high-performance reporting interfaces so planners can explore large datasets and spot forecast changes, pricing exceptions and inventory risks.','Worked with event-driven processing, Docker, cloud services and production monitoring.']]],
+   tags:['REST APIs','Forecasting','Pricing logic','Event-driven','Docker','Cloud','Reporting UI']},
+  {k:'op',co:'Optum',t:'Java Full Stack Developer',d:'January 2020 – August 2023',loc:'Provider & patient portals',s:2020,e:2023.58,
+   p:'Developed a web-based healthcare application with a provider portal and a patient portal.',
+   g:[['Highlights',['Designed a microservice architecture in Java and Spring Boot, decomposing a monolith into Provider Profile Management and Patient Management services.','Enhanced the claims submission portal for real-time claims, integrated with an Optum processing engine through message queuing.','Built a real-time eligibility verification model for checking patients\' insurance and benefits; used SQL and NoSQL stores.','Optimized React SPA performance, added caching for frequently accessed data, and implemented multi-factor authentication and encrypted data transfer.']]],
+   tags:['Java','Spring Boot','Microservices','React','SQL','NoSQL','Message queues','MFA','Containers']},
+  {k:'fk',co:'Flipkart',t:'Java Developer',d:'June 2018 – October 2019',loc:'Hyderabad, India',s:2018.42,e:2019.83,p:'Java development for one of India\'s largest e-commerce platforms.',g:[],tags:['Java']}
+];
+const t0=2018,t1=2027,pct=x=>((x-t0)/(t1-t0)*100).toFixed(2);
+document.getElementById('tl').innerHTML=jobs.slice().reverse().map(j=>`<div class="tl-row"><span>${j.co}</span><div class="tl-track"><div class="tl-bar" style="left:${pct(j.s)}%;width:${(pct(j.e)-pct(j.s)).toFixed(2)}%;background:${C[j.k]}"></div></div></div>`).join('')+
+ `<div class="tl-axis"><span></span><div>${[2018,2020,2022,2024,2026].map(y=>`<span>${y}</span>`).join('')}</div></div>`;
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job"><div><div class="co"><i style="background:${C[j.k]}"></i>${j.co}</div><div class="title">${j.t}</div><div class="meta">${j.d}<br>${j.loc}</div>${j.now?'<span class="now">Current</span>':''}</div><div><p>${j.p}</p>${j.g.map(([h,l])=>`${j.g.length>1?`<h3>${h}</h3>`:''}<ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul>`).join('')}<div class="tags">${j.tags.map(x=>`<span>${x}</span>`).join('')}</div></div></article>`).join('');
+
+const sk=[
+  ['Java full stack (core)','#f89820',['Java','Spring Boot','Microservices','REST APIs','Kafka','Event-driven architecture','React','Vue.js','TypeScript','JavaScript','PHP / Laravel','Node.js','Express']],
+  ['Python & Gen AI','#4fc1c6',['Python','FastAPI','LLMs','RAG','AI Agents','LangChain','LangGraph','MCP','OpenAI','Azure OpenAI','Vector Databases','Prompt Engineering']],
+  ['Microsoft AI platform','#a78bfa',['Copilot Studio','Power Platform','Agent Framework']],
+  ['Data','#9aa6e8',['SQL','PostgreSQL','MySQL','Oracle','MongoDB','Redis','DynamoDB','Cassandra','Vector DBs']],
+  ['Cloud & DevOps','#4fc1c6',['AWS','Azure','GCP','Serverless','Docker','Kubernetes','CI/CD']]
+];
+document.getElementById('skills-grid').innerHTML=sk.map(([h,c,l])=>`<div class="sk"><h3><i style="background:${c}"></i>${h}</h3><div class="tags">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+const badge=c=>`<svg viewBox="0 0 48 48"><circle cx="24" cy="20" r="15" fill="${c}"/><path d="M15 32l-4 12 8-4 5 6 2-12M33 32l4 12-8-4-5 6-2-12" fill="${c}" opacity=".7"/><path d="M17 20l5 5 9-10" stroke="#0b1433" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const certs=[['AWS Certified DevOps Engineer – Professional','Amazon Web Services','#a78bfa'],['AWS Certified Solutions Architect','Amazon Web Services','#4fc1c6'],['Meta Front-End Developer – Professional','Meta','#3b4fd8']];
+document.getElementById('certlist').innerHTML=certs.map(([n,i,c])=>`<div class="cert">${badge(c)}<div><strong>${n}</strong><span>${i}</span></div></div>`).join('');
+
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select it'}
+  setTimeout(()=>b.textContent='Copy',1600);
+}));
+}
+</script>
+</body>
+</html>
