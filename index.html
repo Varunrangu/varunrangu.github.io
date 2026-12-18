@@ -4,32 +4,55 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Varun Rangu portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a Generative AI engineer, with a hero section, a Java-to-AI career journey, timeline, project highlights, skills, certifications and contact details. Black tech-themed design with a round portrait beside the name with a faint grid, code snippets and an illustrated agent-workflow graphic. Also known as a developer portfolio, online resume or personal site.">
+<link rel="artifact-thumbnail" href="preview.jpg">
+<meta name="description" content="Varun Rangu, Generative AI Engineer and Java full-stack developer in Columbus, OH. AI agents, RAG, LangGraph, FastAPI, Spring Boot and React. Open to remote or hybrid roles in the US.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Varun Rangu · Generative AI Engineer">
+<meta property="og:description" content="Java full stack to Python, FastAPI and Gen AI. AI agents, RAG, LangGraph, Spring Boot, React. Open to remote or hybrid roles in the US.">
+<meta property="og:image" content="https://varunrangu.com/preview.jpg">
+<meta property="og:url" content="https://varunrangu.com/">
+<link rel="canonical" href="https://varunrangu.com/">
+<meta name="twitter:image" content="https://varunrangu.com/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="A personal portfolio website for a Generative AI engineer, with a hero section, a Java-to-AI career journey, timeline, project highlights, skills, certifications and contact details. A quick-facts strip shows location, work arrangement and target roles. Black tech-themed design with an animated neural-network background, a round portrait beside the name, a faint grid, code snippets and an illustrated agent-workflow graphic. Also known as a developer portfolio, online resume or personal site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--navy:#000;--deep:rgba(10,12,20,.72);--panel:rgba(16,19,32,.88);--line:#232842;--ink:#eef1ff;--soft:#aab2d4;--blue:#4c63ff;--teal:#4fc1c6;--acc:#a78bfa;--red:#e8452c;--java:#f89820}
+:root{color-scheme:dark;--navy:#000;--deep:rgba(10,12,20,.55);--panel:rgba(16,19,32,.88);--line:#232842;--ink:#eef1ff;--soft:#aab2d4;--blue:#4c63ff;--teal:#4fc1c6;--acc:#a78bfa;--red:#e8452c;--java:#f89820}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px;background:#000}
-body{margin:0;background:#000;color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;position:relative}
+body{margin:0;background:transparent;color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;position:relative}
 body::before{content:"";position:fixed;inset:0;z-index:-2;background:
  radial-gradient(circle at 15% 10%,rgba(76,99,255,.18),transparent 40%),
  radial-gradient(circle at 85% 70%,rgba(79,193,198,.12),transparent 45%),
  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,
  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,#000}
 .bgcode{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;font:13px/1.9 ui-monospace,"SFMono-Regular",Menlo,monospace;color:rgba(120,140,255,.10);white-space:pre;padding:80px 4vw}
-.bgcode svg{position:absolute;right:-60px;top:120px;width:560px;opacity:.35}
+.bgcode svg{position:absolute;left:-80px;bottom:-60px;width:420px;opacity:.22}
 h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
 h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:28px}
 a{color:inherit}
 .band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
 .scroll{overflow-x:auto}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+body::after{content:"";position:fixed;z-index:-2;width:60vmax;height:60vmax;left:-10vmax;top:-10vmax;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.13),transparent 60%);animation:drift 26s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate(70vw,60vh)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.hero .wrap>div:first-child>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero .wrap>div:first-child>*:nth-child(2){animation-delay:.08s}.hero .wrap>div:first-child>*:nth-child(3){animation-delay:.16s}.hero .wrap>div:first-child>*:nth-child(4){animation-delay:.24s}.hero .wrap>div:first-child>*:nth-child(5){animation-delay:.32s}
+.art{animation:rise 1s .2s cubic-bezier(.2,.7,.2,1) both}
+.glow{position:relative;overflow:hidden}
+.glow::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--x,50%) var(--y,50%),rgba(167,139,250,.16),transparent 60%)}
+.glow:hover::before{opacity:1}
+.glow>*{position:relative}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<canvas id="net" aria-hidden="true"></canvas>
 <div class="bgcode" aria-hidden="true">@RestController
 public class ClaimsController {
   @GetMapping("/providers/{id}")
@@ -54,10 +77,13 @@ nav .logo{display:flex;align-items:center;gap:10px}nav .logo img{width:34px;heig
 nav .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav .links a{flex:none;text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:8px;font-weight:500}
 nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--panel)}
+nav .book{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:10px;background:var(--acc);color:#0a0718;font-weight:700;font-size:15px;text-decoration:none;margin-left:6px}
+nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
+@media(max-width:480px){nav .book span{display:none}nav .book{padding:0 11px}}
 @media(max-width:640px){nav .links a.opt{display:none}}
 </style>
 <nav aria-label="Main"><div class="wrap">
-  <a class="logo" href="#top"><img src="photo.jpg" alt="">Varun<b>.</b></a>
+  <a class="logo" href="#top"><img src="headshot.jpg" alt="">Varun<b>.</b></a>
   <div class="links">
     <a href="#about" class="opt">About</a>
     <a href="#journey">Journey</a>
@@ -66,15 +92,22 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
     <a href="#certs" class="opt">Certifications</a>
     <a href="#contact">Contact</a>
   </div>
+  <a class="book" href="https://calendly.com/varunrangu00/30min" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Book a call</span></a>
 </div></nav>
 
 <style>
 .hero{position:relative}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
-.status{display:inline-flex;align-items:center;gap:10px;background:rgba(79,193,198,.1);border:1px solid rgba(79,193,198,.35);color:var(--teal);padding:7px 14px;border-radius:99px;font-weight:600;font-size:14px;margin-top:22px}
-.status i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(79,193,198,.22);animation:pulse 2.4s infinite}
+.facts{margin-top:22px;display:grid;grid-template-columns:auto auto minmax(0,1fr);border:1px solid var(--line);border-radius:14px;background:rgba(12,14,26,.8);overflow:hidden}
+.facts>div{padding:11px 16px;border-right:1px solid var(--line)}.facts>div:last-child{border-right:0}
+.facts small{display:block;font-size:13px;color:var(--soft)}
+.facts b{display:flex;align-items:center;gap:8px;font:700 15px/1.35 "Red Hat Display",sans-serif;color:var(--ink)}
+.facts .open b{color:var(--teal)}
+@media(max-width:620px){.facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.facts>div:last-child{grid-column:1/-1;border-top:1px solid var(--line)}.facts>div:nth-child(2){border-right:0}}
+.status{display:none}
+.facts i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(79,193,198,.22);animation:pulse 2.4s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(79,193,198,0)}}
-.hero h1{font-size:clamp(44px,6.4vw,76px);font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,4.4vw,60px);font-weight:800;letter-spacing:-.02em;margin-bottom:14px;white-space:nowrap}
 .role{font:700 clamp(20px,2.4vw,26px) "Red Hat Display",sans-serif;color:var(--acc);margin:0 0 18px}
 .path{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 20px;font:700 clamp(16px,1.9vw,19px) "Red Hat Display",sans-serif}
 .path span{padding:6px 14px;border-radius:10px;border:1.5px solid}
@@ -82,24 +115,38 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
 .path .a{color:var(--teal);border-color:var(--teal);background:rgba(79,193,198,.08)}
 .path b{color:var(--soft)}
 .lead{color:var(--soft);font-size:17px;max-width:58ch;margin:0 0 30px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:var(--panel);transition:transform .15s,border-color .15s}
+.cta{display:flex;flex-wrap:nowrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;white-space:nowrap;flex:0 1 auto;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:var(--panel);transition:transform .15s,border-color .15s}
 .btn:hover{transform:translateY(-2px);border-color:var(--acc)}
 .btn.main{background:var(--acc);color:#0a0718;border-color:var(--acc)}
 .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .btn svg{width:18px;height:18px}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}.spin.rev{animation-duration:70s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flow path{stroke-dasharray:10 190;animation:flow 2.6s linear infinite}
+@keyframes flow{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.8s ease-out infinite}
+@keyframes ping{from{transform:scale(1);opacity:.8}to{transform:scale(1.7);opacity:0}}
+.frame{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
 .who{display:flex;align-items:center;gap:clamp(16px,3vw,28px);margin-bottom:22px}
 .frame{flex:none;width:clamp(104px,14vw,168px);aspect-ratio:1;border-radius:50%;}
-.frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:50%;background:#111}
-.who h1{margin-bottom:8px}.who .role{margin:0}
-.art svg{width:100%;height:auto;display:block}
+.frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-radius:50%;background:#111}
+.who>div:last-child{flex:1;container-type:inline-size}
+.who h1{margin-bottom:8px;font-size:min(60px,max(30px,14cqi))}.who .role{margin:0;white-space:nowrap;font-size:min(23px,max(12px,4.7cqi))}
+.art svg{width:100%;height:auto;display:block;overflow:visible}
+.orbit{transform-box:view-box;transform-origin:280px 240px;animation:spin 14s linear infinite}.orbit.slow{animation-duration:22s;animation-direction:reverse}
+.node{animation:bob 6s ease-in-out infinite}.node.d2{animation-delay:-1.2s}.node.d3{animation-delay:-2.4s}.node.d4{animation-delay:-3.6s}.node.d5{animation-delay:-4.8s}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@media(max-width:1100px){.cta{gap:8px}.btn{padding:0 13px;font-size:15px}}
+@media(max-width:520px){.cta{gap:6px}.btn{padding:0 9px;font-size:14px;gap:5px;flex:1 1 auto}.btn svg{display:none}}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{max-width:440px;margin-inline:auto}}
-@media(max-width:480px){.who{flex-direction:column;align-items:flex-start}}
+@media(max-width:480px){.who{flex-direction:column;align-items:flex-start}.who>div:last-child{width:100%}}
 </style>
 <header class="hero band" id="top"><div class="wrap">
   <div>
     <div class="who">
-      <div class="frame"><img src="photo.jpg" alt="Portrait of Varun Rangu" width="720" height="720"></div>
+      <div class="frame"><img src="headshot.jpg" alt="Portrait of Varun Rangu" width="720" height="720"></div>
       <div>
         <h1>Varun Rangu</h1>
         <p class="role">Generative AI Engineer @ Mutual of Omaha</p>
@@ -110,35 +157,78 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
     <div class="cta">
       <a class="btn main" href="mailto:varunrangu00@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/varunnr7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.33-1.95 2.7V21h-4z"/></svg>LinkedIn</a>
+      <a class="btn" href="https://github.com/Varunrangu" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
       <a class="btn" href="#experience">See my work</a>
     </div>
-    <span class="status"><i></i>Open to Gen AI Engineer, AI Engineer, LLM Engineer &amp; Full Stack Developer roles</span>
+    <div class="facts" aria-label="Quick facts">
+      <div><small>Based in</small><b>Columbus, OH</b></div>
+      <div class="open"><small>Open to</small><b><i></i>Remote · Hybrid</b></div>
+      <div><small>Looking for</small><b>Gen AI, AI &amp; LLM Engineer or Full Stack Developer roles in the US</b></div>
+    </div>
   </div>
   <div class="art" aria-hidden="true">
-    <svg viewBox="0 0 520 440">
+    <svg viewBox="0 0 560 480">
       <defs>
-        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#4fc1c6"/></linearGradient>
-        <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16182a"/><stop offset="1" stop-color="#0b0c16"/></linearGradient>
+        <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#a78bfa" stop-opacity=".38"/><stop offset=".45" stop-color="#4fc1c6" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+        <radialGradient id="core" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#d9ccff"/><stop offset=".45" stop-color="#a78bfa"/><stop offset="1" stop-color="#3fa9b0"/></radialGradient>
+        <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1d33" stop-opacity=".95"/><stop offset="1" stop-color="#0b0c18" stop-opacity=".95"/></linearGradient>
+        <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#4fc1c6"/></linearGradient>
+        <linearGradient id="java" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb453"/><stop offset="1" stop-color="#f27d0c"/></linearGradient>
+        <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
       </defs>
-      <circle cx="260" cy="220" r="200" fill="#0e1020" opacity=".8"/>
-      <circle cx="260" cy="220" r="140" fill="none" stroke="#2a2f52" stroke-dasharray="4 8"/>
-      <g stroke="#4fc1c6" stroke-width="2.5" fill="none" opacity=".75">
-        <path d="M260 220 C200 160 150 110 110 92"/><path d="M260 220 C330 150 380 110 412 92"/>
-        <path d="M260 220 C170 240 120 270 96 300"/><path d="M260 220 C350 250 400 280 424 306"/>
-        <path d="M260 220 L260 360" stroke="#f89820"/>
+      <circle cx="280" cy="240" r="230" fill="url(#halo)"/>
+      <circle cx="280" cy="240" r="200" fill="none" stroke="#ffffff" stroke-opacity=".06"/>
+      <circle class="spin" cx="280" cy="240" r="160" fill="none" stroke="#a78bfa" stroke-opacity=".35" stroke-dasharray="2 10"/>
+      <circle class="spin rev" cx="280" cy="240" r="118" fill="none" stroke="#4fc1c6" stroke-opacity=".3" stroke-dasharray="40 14 4 14"/>
+      <g class="orbit"><circle cx="280" cy="80" r="5" fill="#4fc1c6"/><circle cx="440" cy="240" r="3.5" fill="#a78bfa"/></g>
+      <g class="orbit slow"><circle cx="280" cy="358" r="4" fill="#f89820"/><circle cx="162" cy="240" r="3" fill="#4fc1c6"/></g>
+
+      <g fill="none" stroke-width="2" stroke-opacity=".55">
+        <path d="M196 116 C230 150 240 190 280 240" stroke="url(#edge)"/>
+        <path d="M364 116 C330 150 320 190 280 240" stroke="url(#edge)"/>
+        <path d="M180 300 C220 290 240 260 280 240" stroke="url(#edge)"/>
+        <path d="M380 300 C340 290 320 260 280 240" stroke="url(#edge)"/>
+        <path d="M280 384 L280 240" stroke="#f89820"/>
       </g>
-      <g font-family="Red Hat Display, sans-serif" font-weight="700" font-size="15" text-anchor="middle">
-        <rect x="40" y="62" width="140" height="58" rx="14" fill="url(#g2)" stroke="#a78bfa" stroke-width="1.5"/><text x="110" y="97" fill="#eef1ff">LangGraph</text>
-        <rect x="342" y="62" width="140" height="58" rx="14" fill="url(#g2)" stroke="#a78bfa" stroke-width="1.5"/><text x="412" y="97" fill="#eef1ff">MCP tools</text>
-        <rect x="26" y="272" width="140" height="58" rx="14" fill="url(#g2)" stroke="#a78bfa" stroke-width="1.5"/><text x="96" y="307" fill="#eef1ff">RAG + vectors</text>
-        <rect x="354" y="278" width="140" height="58" rx="14" fill="url(#g2)" stroke="#a78bfa" stroke-width="1.5"/><text x="424" y="313" fill="#eef1ff">FastAPI</text>
-        <rect x="160" y="356" width="200" height="56" rx="14" fill="#f89820"/><text x="260" y="390" fill="#000">Java · Spring Boot</text>
+      <g class="flow" stroke-width="3.5" fill="none" stroke-linecap="round">
+        <path d="M196 116 C230 150 240 190 280 240" stroke="#c9b8ff"/>
+        <path d="M364 116 C330 150 320 190 280 240" stroke="#8fe3e6" style="animation-delay:-.7s"/>
+        <path d="M180 300 C220 290 240 260 280 240" stroke="#c9b8ff" style="animation-delay:-1.3s"/>
+        <path d="M380 300 C340 290 320 260 280 240" stroke="#8fe3e6" style="animation-delay:-1.9s"/>
+        <path d="M280 384 L280 240" stroke="#ffd29a" style="animation-delay:-.4s"/>
       </g>
-      <circle cx="260" cy="220" r="66" fill="url(#g1)"/>
-      <path d="M210 196 a66 66 0 0 1 90 -32" stroke="#fff" stroke-opacity=".45" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <text x="260" y="214" text-anchor="middle" font-family="Red Hat Display, sans-serif" font-weight="800" font-size="26" fill="#0a0718">LLM</text>
-      <text x="260" y="240" text-anchor="middle" font-family="Red Hat Text, sans-serif" font-weight="700" font-size="13" fill="#0a0718">agent core</text>
-      <circle cx="160" cy="132" r="5" fill="#a78bfa"/><circle cx="356" cy="150" r="5" fill="#f89820"/><circle cx="168" cy="262" r="5" fill="#a78bfa"/>
+
+      <circle cx="280" cy="240" r="84" fill="#a78bfa" opacity=".45" filter="url(#soft)"/>
+      <circle class="ping" cx="280" cy="240" r="70" fill="none" stroke="#c9b8ff" stroke-width="2.5"/>
+      <circle cx="280" cy="240" r="70" fill="url(#core)"/>
+      <circle cx="280" cy="240" r="70" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
+      <path class="spin" d="M222 214 a62 62 0 0 1 84 -36" stroke="#fff" stroke-opacity=".55" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <text x="280" y="236" text-anchor="middle" font-family="Red Hat Display, sans-serif" font-weight="800" font-size="30" fill="#0a0718">LLM</text>
+      <text x="280" y="260" text-anchor="middle" font-family="Red Hat Text, sans-serif" font-weight="700" font-size="13" fill="#1a1238">agent core</text>
+
+      <g font-family="Red Hat Display, sans-serif">
+        <g class="node"><rect x="24" y="52" width="178" height="66" rx="16" fill="url(#card)" stroke="#a78bfa" stroke-opacity=".7"/>
+          <circle cx="58" cy="85" r="18" fill="#a78bfa" fill-opacity=".16"/>
+          <g stroke="#c9b8ff" stroke-width="2" fill="none"><circle cx="50" cy="79" r="3.5"/><circle cx="66" cy="79" r="3.5"/><circle cx="58" cy="93" r="3.5"/><path d="M53 80h9M52 82l4 8M64 82l-4 8"/></g>
+          <text x="86" y="82" font-weight="700" font-size="16" fill="#eef1ff">LangGraph</text><text x="86" y="101" font-family="Red Hat Text, sans-serif" font-size="12" fill="#9aa3c8">orchestration</text></g>
+        <g class="node d2"><rect x="358" y="52" width="178" height="66" rx="16" fill="url(#card)" stroke="#4fc1c6" stroke-opacity=".7"/>
+          <circle cx="392" cy="85" r="18" fill="#4fc1c6" fill-opacity=".16"/>
+          <g stroke="#8fe3e6" stroke-width="2" fill="none" stroke-linecap="round"><path d="M386 76v6M398 76v6M383 82h18v4a9 9 0 0 1-18 0zM392 95v4"/></g>
+          <text x="420" y="82" font-weight="700" font-size="16" fill="#eef1ff">MCP tools</text><text x="420" y="101" font-family="Red Hat Text, sans-serif" font-size="12" fill="#9aa3c8">tool calling</text></g>
+        <g class="node d3"><rect x="8" y="268" width="178" height="66" rx="16" fill="url(#card)" stroke="#a78bfa" stroke-opacity=".7"/>
+          <circle cx="42" cy="301" r="18" fill="#a78bfa" fill-opacity=".16"/>
+          <g stroke="#c9b8ff" stroke-width="2" fill="none"><ellipse cx="42" cy="293" rx="9" ry="3.5"/><path d="M33 293v16c0 2 4 3.5 9 3.5s9-1.5 9-3.5v-16M33 301c0 2 4 3.5 9 3.5s9-1.5 9-3.5"/></g>
+          <text x="70" y="298" font-weight="700" font-size="16" fill="#eef1ff">RAG + vectors</text><text x="70" y="317" font-family="Red Hat Text, sans-serif" font-size="12" fill="#9aa3c8">semantic search</text></g>
+        <g class="node d4"><rect x="374" y="268" width="178" height="66" rx="16" fill="url(#card)" stroke="#4fc1c6" stroke-opacity=".7"/>
+          <circle cx="408" cy="301" r="18" fill="#4fc1c6" fill-opacity=".16"/>
+          <path d="M411 290l-9 13h7l-3 10 10-14h-7z" fill="#8fe3e6"/>
+          <text x="436" y="298" font-weight="700" font-size="16" fill="#eef1ff">FastAPI</text><text x="436" y="317" font-family="Red Hat Text, sans-serif" font-size="12" fill="#9aa3c8">AI services</text></g>
+        <g class="node d5"><rect x="160" y="384" width="240" height="70" rx="18" fill="url(#java)"/>
+          <rect x="160" y="384" width="240" height="35" rx="18" fill="#fff" fill-opacity=".12"/>
+          <circle cx="198" cy="419" r="19" fill="#000" fill-opacity=".14"/>
+          <g stroke="#2a1300" stroke-width="2" fill="none" stroke-linecap="round"><path d="M195 414h16v6a8 8 0 0 1-16 0zM211 416h3a3 3 0 0 1 0 6h-3M199 408c0-2 2-2 2-4M205 408c0-2 2-2 2-4"/></g>
+          <text x="232" y="415" font-weight="800" font-size="17" fill="#1a0c00">Java · Spring Boot</text><text x="232" y="435" font-family="Red Hat Text, sans-serif" font-weight="600" font-size="12" fill="#3d1f00">enterprise core</text></g>
+      </g>
     </svg>
   </div>
 </div></header>
@@ -273,7 +363,8 @@ nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--
 #contact{background:linear-gradient(160deg,rgba(76,99,255,.22),transparent 70%)}
 #contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
 #contact h2{font-size:clamp(34px,5vw,52px);margin-bottom:14px}
-#contact .lead{margin-bottom:0}
+#contact .lead{margin-bottom:24px}
+#contact .btn.main{min-height:52px;font-size:17px}
 .cards{display:grid;gap:12px}
 .cc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .cc svg{width:24px;height:24px;color:var(--teal)}
@@ -287,7 +378,8 @@ footer{background:#000;color:var(--soft);font-size:14px;padding:24px max(5vw,16p
 <section id="contact" class="band"><div class="wrap">
   <div>
     <h2>Let's build something reliable</h2>
-    <p class="lead">Open to Gen AI Engineer, AI Engineer, LLM Engineer and Full Stack Developer roles. Based in the United States.</p>
+    <p class="lead">Looking for Gen AI, AI &amp; LLM Engineer or Full Stack Developer roles. Based in Columbus, OH · open to remote or hybrid work in the US.</p>
+    <a class="btn main" href="https://calendly.com/varunrangu00/30min" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book a 30-minute call</a>
   </div>
   <div class="cards">
     <div class="cc">
@@ -304,6 +396,11 @@ footer{background:#000;color:var(--soft);font-size:14px;padding:24px max(5vw,16p
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.33-1.95 2.7V21h-4z"/></svg>
       <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/varunnr7" target="_blank" rel="noopener">linkedin.com/in/varunnr7</a></div>
       <button type="button" data-copy="https://www.linkedin.com/in/varunnr7">Copy</button>
+    </div>
+    <div class="cc">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+      <div><small>GitHub</small><a href="https://github.com/Varunrangu" target="_blank" rel="noopener">github.com/Varunrangu</a></div>
+      <button type="button" data-copy="https://github.com/Varunrangu">Copy</button>
     </div>
   </div>
 </div></section>
@@ -377,6 +474,46 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',a
   try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select it'}
   setTimeout(()=>b.textContent='Copy',1600);
 }));
+/* card spotlight */
+document.querySelectorAll('.job,.sk,.cert,.bring li,.cc').forEach(el=>{
+  el.classList.add('glow');
+  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--x',(e.clientX-r.left)+'px');el.style.setProperty('--y',(e.clientY-r.top)+'px')});
+});
+
+/* neural-network background */
+const cv=document.getElementById('net'),cx=cv.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cols=['167,139,250','79,193,198','248,152,32'];
+let W=0,H=0,dpr=1,pts=[],mouse={x:-9999,y:-9999},raf=0;
+function size(){
+  dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
+  cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+  const n=Math.round(Math.min(90,Math.max(30,W*H/16000)));
+  pts=Array.from({length:n},(_,i)=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.6+.8,c:cols[i%7===0?2:i%2]}));
+}
+function frame(){
+  cx.clearRect(0,0,W,H);
+  const L=140;
+  for(const p of pts){
+    if(!still){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+    const dx=p.x-mouse.x,dy=p.y-mouse.y,d=Math.hypot(dx,dy);
+    if(d<120&&d>0&&!still){p.x+=dx/d*.8;p.y+=dy/d*.8}
+  }
+  for(let i=0;i<pts.length;i++){const a=pts[i];
+    for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+      if(d<L){cx.strokeStyle=`rgba(${a.c},${(1-d/L)*.28})`;cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+    const md=Math.hypot(a.x-mouse.x,a.y-mouse.y);
+    if(md<180){cx.strokeStyle=`rgba(167,139,250,${(1-md/180)*.45})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(mouse.x,mouse.y);cx.stroke()}
+  }
+  for(const p of pts){cx.fillStyle=`rgba(${p.c},.85)`;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill()}
+  if(!still&&!document.hidden)raf=requestAnimationFrame(frame);
+}
+const onResize=()=>{size();if(still)frame()};
+addEventListener('resize',onResize);
+addEventListener('pointermove',e=>{mouse.x=e.clientX;mouse.y=e.clientY});
+addEventListener('pointerleave',()=>{mouse.x=mouse.y=-9999});
+document.addEventListener('visibilitychange',()=>{cancelAnimationFrame(raf);if(!document.hidden)frame()});
+size();frame();
 }
 </script>
 </body>
