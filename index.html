@@ -20,16 +20,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--navy:#000;--deep:rgba(10,12,20,.55);--panel:rgba(16,19,32,.88);--line:#232842;--ink:#eef1ff;--soft:#aab2d4;--blue:#4c63ff;--teal:#4fc1c6;--acc:#a78bfa;--red:#e8452c;--java:#f89820}
+:root{color-scheme:dark;--navy:#000;--deep:rgba(12,12,15,.55);--panel:rgba(18,18,22,.88);--line:#27272e;--ink:#f4f4f5;--soft:#b4b4bd;--blue:#3b82f6;--teal:#4fc1c6;--acc:#ffad5c;--red:#e8452c;--java:#f89820}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px;background:#000}
 body{margin:0;background:transparent;color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;position:relative}
 body::before{content:"";position:fixed;inset:0;z-index:-2;background:
- radial-gradient(circle at 15% 10%,rgba(76,99,255,.18),transparent 40%),
+ radial-gradient(circle at 15% 10%,rgba(255,150,60,.18),transparent 40%),
  radial-gradient(circle at 85% 70%,rgba(79,193,198,.12),transparent 45%),
  linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,
  linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,#000}
-.bgcode{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;font:13px/1.9 ui-monospace,"SFMono-Regular",Menlo,monospace;color:rgba(120,140,255,.10);white-space:pre;padding:80px 4vw}
+.bgcode{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;font:13px/1.9 ui-monospace,"SFMono-Regular",Menlo,monospace;color:rgba(170,175,185,.10);white-space:pre;padding:80px 4vw}
 .bgcode svg{position:absolute;left:-80px;bottom:-60px;width:420px;opacity:.22}
 h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
 h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:28px}
@@ -38,14 +38,14 @@ a{color:inherit}
 .wrap{max-width:1240px;margin-inline:auto}
 .scroll{overflow-x:auto}
 #net{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-body::after{content:"";position:fixed;z-index:-2;width:60vmax;height:60vmax;left:-10vmax;top:-10vmax;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.13),transparent 60%);animation:drift 26s ease-in-out infinite alternate;pointer-events:none}
+body::after{content:"";position:fixed;z-index:-2;width:60vmax;height:60vmax;left:-10vmax;top:-10vmax;border-radius:50%;background:radial-gradient(circle,rgba(255,173,92,.13),transparent 60%);animation:drift 26s ease-in-out infinite alternate;pointer-events:none}
 @keyframes drift{to{transform:translate(70vw,60vh)}}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}}
 .hero .wrap>div:first-child>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
 .hero .wrap>div:first-child>*:nth-child(2){animation-delay:.08s}.hero .wrap>div:first-child>*:nth-child(3){animation-delay:.16s}.hero .wrap>div:first-child>*:nth-child(4){animation-delay:.24s}.hero .wrap>div:first-child>*:nth-child(5){animation-delay:.32s}
 .art{animation:rise 1s .2s cubic-bezier(.2,.7,.2,1) both}
 .glow{position:relative;overflow:hidden}
-.glow::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--x,50%) var(--y,50%),rgba(167,139,250,.16),transparent 60%)}
+.glow::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--x,50%) var(--y,50%),rgba(255,173,92,.16),transparent 60%)}
 .glow:hover::before{opacity:1}
 .glow>*{position:relative}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -66,7 +66,7 @@ async def run(req: AgentRequest):
 
 kubectl rollout status deploy/genai-api
 docker build -t llm-service:latest .
-<svg viewBox="0 0 400 400" fill="none" stroke="#4c63ff" stroke-width="2"><path d="M0 60h120l40 40h120l40-40h80M0 200h80l40-40h100l40 40h140M0 330h160l40-40h80l40 40h80M120 60v80M280 100v120M200 160v130"/><g fill="#4c63ff"><circle cx="120" cy="140" r="6"/><circle cx="280" cy="220" r="6"/><circle cx="200" cy="290" r="6"/><circle cx="160" cy="100" r="5"/><circle cx="360" cy="200" r="5"/></g></svg></div>
+<svg viewBox="0 0 400 400" fill="none" stroke="#3b82f6" stroke-width="2"><path d="M0 60h120l40 40h120l40-40h80M0 200h80l40-40h100l40 40h140M0 330h160l40-40h80l40 40h80M120 60v80M280 100v120M200 160v130"/><g fill="#3b82f6"><circle cx="120" cy="140" r="6"/><circle cx="280" cy="220" r="6"/><circle cx="200" cy="290" r="6"/><circle cx="160" cy="100" r="5"/><circle cx="360" cy="200" r="5"/></g></svg></div>
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.82);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
@@ -77,7 +77,7 @@ nav .logo{display:flex;align-items:center;gap:10px}nav .logo img{width:34px;heig
 nav .links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav .links a{flex:none;text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:8px;font-weight:500}
 nav .links a:hover,nav .links a:focus-visible{color:var(--ink);background:var(--panel)}
-nav .book{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:10px;background:var(--acc);color:#0a0718;font-weight:700;font-size:15px;text-decoration:none;margin-left:6px}
+nav .book{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:10px;background:var(--acc);color:#1a0c00;font-weight:700;font-size:15px;text-decoration:none;margin-left:6px}
 nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
 @media(max-width:480px){nav .book span{display:none}nav .book{padding:0 11px}}
 @media(max-width:640px){nav .links a.opt{display:none}}
@@ -98,7 +98,7 @@ nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
 <style>
 .hero{position:relative}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
-.facts{margin-top:22px;display:grid;grid-template-columns:auto auto minmax(0,1fr);border:1px solid var(--line);border-radius:14px;background:rgba(12,14,26,.8);overflow:hidden}
+.facts{margin-top:22px;display:grid;grid-template-columns:auto auto minmax(0,1fr);border:1px solid var(--line);border-radius:14px;background:rgba(14,14,18,.8);overflow:hidden}
 .facts>div{padding:11px 16px;border-right:1px solid var(--line)}.facts>div:last-child{border-right:0}
 .facts small{display:block;font-size:13px;color:var(--soft)}
 .facts b{display:flex;align-items:center;gap:8px;font:700 15px/1.35 "Red Hat Display",sans-serif;color:var(--ink)}
@@ -118,7 +118,7 @@ nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
 .cta{display:flex;flex-wrap:nowrap;gap:10px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;white-space:nowrap;flex:0 1 auto;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:var(--panel);transition:transform .15s,border-color .15s}
 .btn:hover{transform:translateY(-2px);border-color:var(--acc)}
-.btn.main{background:var(--acc);color:#0a0718;border-color:var(--acc)}
+.btn.main{background:var(--acc);color:#1a0c00;border-color:var(--acc)}
 .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .btn svg{width:18px;height:18px}
 .spin{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}.spin.rev{animation-duration:70s;animation-direction:reverse}
@@ -169,18 +169,18 @@ nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
   <div class="art" aria-hidden="true">
     <svg viewBox="0 0 560 480">
       <defs>
-        <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#a78bfa" stop-opacity=".38"/><stop offset=".45" stop-color="#4fc1c6" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
-        <radialGradient id="core" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#d9ccff"/><stop offset=".45" stop-color="#a78bfa"/><stop offset="1" stop-color="#3fa9b0"/></radialGradient>
-        <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1d33" stop-opacity=".95"/><stop offset="1" stop-color="#0b0c18" stop-opacity=".95"/></linearGradient>
-        <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#4fc1c6"/></linearGradient>
+        <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffad5c" stop-opacity=".38"/><stop offset=".45" stop-color="#4fc1c6" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+        <radialGradient id="core" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffe1c2"/><stop offset=".45" stop-color="#ffad5c"/><stop offset="1" stop-color="#3fa9b0"/></radialGradient>
+        <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1c21" stop-opacity=".95"/><stop offset="1" stop-color="#0c0c0f" stop-opacity=".95"/></linearGradient>
+        <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffad5c"/><stop offset="1" stop-color="#4fc1c6"/></linearGradient>
         <linearGradient id="java" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb453"/><stop offset="1" stop-color="#f27d0c"/></linearGradient>
         <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
       </defs>
       <circle cx="280" cy="240" r="230" fill="url(#halo)"/>
       <circle cx="280" cy="240" r="200" fill="none" stroke="#ffffff" stroke-opacity=".06"/>
-      <circle class="spin" cx="280" cy="240" r="160" fill="none" stroke="#a78bfa" stroke-opacity=".35" stroke-dasharray="2 10"/>
+      <circle class="spin" cx="280" cy="240" r="160" fill="none" stroke="#ffad5c" stroke-opacity=".35" stroke-dasharray="2 10"/>
       <circle class="spin rev" cx="280" cy="240" r="118" fill="none" stroke="#4fc1c6" stroke-opacity=".3" stroke-dasharray="40 14 4 14"/>
-      <g class="orbit"><circle cx="280" cy="80" r="5" fill="#4fc1c6"/><circle cx="440" cy="240" r="3.5" fill="#a78bfa"/></g>
+      <g class="orbit"><circle cx="280" cy="80" r="5" fill="#4fc1c6"/><circle cx="440" cy="240" r="3.5" fill="#ffad5c"/></g>
       <g class="orbit slow"><circle cx="280" cy="358" r="4" fill="#f89820"/><circle cx="162" cy="240" r="3" fill="#4fc1c6"/></g>
 
       <g fill="none" stroke-width="2" stroke-opacity=".55">
@@ -191,38 +191,38 @@ nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
         <path d="M280 384 L280 240" stroke="#f89820"/>
       </g>
       <g class="flow" stroke-width="3.5" fill="none" stroke-linecap="round">
-        <path d="M196 116 C230 150 240 190 280 240" stroke="#c9b8ff"/>
+        <path d="M196 116 C230 150 240 190 280 240" stroke="#ffd0a1"/>
         <path d="M364 116 C330 150 320 190 280 240" stroke="#8fe3e6" style="animation-delay:-.7s"/>
-        <path d="M180 300 C220 290 240 260 280 240" stroke="#c9b8ff" style="animation-delay:-1.3s"/>
+        <path d="M180 300 C220 290 240 260 280 240" stroke="#ffd0a1" style="animation-delay:-1.3s"/>
         <path d="M380 300 C340 290 320 260 280 240" stroke="#8fe3e6" style="animation-delay:-1.9s"/>
         <path d="M280 384 L280 240" stroke="#ffd29a" style="animation-delay:-.4s"/>
       </g>
 
-      <circle cx="280" cy="240" r="84" fill="#a78bfa" opacity=".45" filter="url(#soft)"/>
-      <circle class="ping" cx="280" cy="240" r="70" fill="none" stroke="#c9b8ff" stroke-width="2.5"/>
+      <circle cx="280" cy="240" r="84" fill="#ffad5c" opacity=".45" filter="url(#soft)"/>
+      <circle class="ping" cx="280" cy="240" r="70" fill="none" stroke="#ffd0a1" stroke-width="2.5"/>
       <circle cx="280" cy="240" r="70" fill="url(#core)"/>
       <circle cx="280" cy="240" r="70" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
       <path class="spin" d="M222 214 a62 62 0 0 1 84 -36" stroke="#fff" stroke-opacity=".55" stroke-width="4" fill="none" stroke-linecap="round"/>
-      <text x="280" y="236" text-anchor="middle" font-family="Red Hat Display, sans-serif" font-weight="800" font-size="30" fill="#0a0718">LLM</text>
-      <text x="280" y="260" text-anchor="middle" font-family="Red Hat Text, sans-serif" font-weight="700" font-size="13" fill="#1a1238">agent core</text>
+      <text x="280" y="236" text-anchor="middle" font-family="Red Hat Display, sans-serif" font-weight="800" font-size="30" fill="#1a0c00">LLM</text>
+      <text x="280" y="260" text-anchor="middle" font-family="Red Hat Text, sans-serif" font-weight="700" font-size="13" fill="#3d1f00">agent core</text>
 
       <g font-family="Red Hat Display, sans-serif">
-        <g class="node"><rect x="24" y="52" width="178" height="66" rx="16" fill="url(#card)" stroke="#a78bfa" stroke-opacity=".7"/>
-          <circle cx="58" cy="85" r="18" fill="#a78bfa" fill-opacity=".16"/>
-          <g stroke="#c9b8ff" stroke-width="2" fill="none"><circle cx="50" cy="79" r="3.5"/><circle cx="66" cy="79" r="3.5"/><circle cx="58" cy="93" r="3.5"/><path d="M53 80h9M52 82l4 8M64 82l-4 8"/></g>
-          <text x="86" y="82" font-weight="700" font-size="16" fill="#eef1ff">LangGraph</text><text x="86" y="101" font-family="Red Hat Text, sans-serif" font-size="12" fill="#9aa3c8">orchestration</text></g>
+        <g class="node"><rect x="24" y="52" width="178" height="66" rx="16" fill="url(#card)" stroke="#ffad5c" stroke-opacity=".7"/>
+          <circle cx="58" cy="85" r="18" fill="#ffad5c" fill-opacity=".16"/>
+          <g stroke="#ffd0a1" stroke-width="2" fill="none"><circle cx="50" cy="79" r="3.5"/><circle cx="66" cy="79" r="3.5"/><circle cx="58" cy="93" r="3.5"/><path d="M53 80h9M52 82l4 8M64 82l-4 8"/></g>
+          <text x="86" y="82" font-weight="700" font-size="16" fill="#f4f4f5">LangGraph</text><text x="86" y="101" font-family="Red Hat Text, sans-serif" font-size="12" fill="#a1a1aa">orchestration</text></g>
         <g class="node d2"><rect x="358" y="52" width="178" height="66" rx="16" fill="url(#card)" stroke="#4fc1c6" stroke-opacity=".7"/>
           <circle cx="392" cy="85" r="18" fill="#4fc1c6" fill-opacity=".16"/>
           <g stroke="#8fe3e6" stroke-width="2" fill="none" stroke-linecap="round"><path d="M386 76v6M398 76v6M383 82h18v4a9 9 0 0 1-18 0zM392 95v4"/></g>
-          <text x="420" y="82" font-weight="700" font-size="16" fill="#eef1ff">MCP tools</text><text x="420" y="101" font-family="Red Hat Text, sans-serif" font-size="12" fill="#9aa3c8">tool calling</text></g>
-        <g class="node d3"><rect x="8" y="268" width="178" height="66" rx="16" fill="url(#card)" stroke="#a78bfa" stroke-opacity=".7"/>
-          <circle cx="42" cy="301" r="18" fill="#a78bfa" fill-opacity=".16"/>
-          <g stroke="#c9b8ff" stroke-width="2" fill="none"><ellipse cx="42" cy="293" rx="9" ry="3.5"/><path d="M33 293v16c0 2 4 3.5 9 3.5s9-1.5 9-3.5v-16M33 301c0 2 4 3.5 9 3.5s9-1.5 9-3.5"/></g>
-          <text x="70" y="298" font-weight="700" font-size="16" fill="#eef1ff">RAG + vectors</text><text x="70" y="317" font-family="Red Hat Text, sans-serif" font-size="12" fill="#9aa3c8">semantic search</text></g>
+          <text x="420" y="82" font-weight="700" font-size="16" fill="#f4f4f5">MCP tools</text><text x="420" y="101" font-family="Red Hat Text, sans-serif" font-size="12" fill="#a1a1aa">tool calling</text></g>
+        <g class="node d3"><rect x="8" y="268" width="178" height="66" rx="16" fill="url(#card)" stroke="#ffad5c" stroke-opacity=".7"/>
+          <circle cx="42" cy="301" r="18" fill="#ffad5c" fill-opacity=".16"/>
+          <g stroke="#ffd0a1" stroke-width="2" fill="none"><ellipse cx="42" cy="293" rx="9" ry="3.5"/><path d="M33 293v16c0 2 4 3.5 9 3.5s9-1.5 9-3.5v-16M33 301c0 2 4 3.5 9 3.5s9-1.5 9-3.5"/></g>
+          <text x="70" y="298" font-weight="700" font-size="16" fill="#f4f4f5">RAG + vectors</text><text x="70" y="317" font-family="Red Hat Text, sans-serif" font-size="12" fill="#a1a1aa">semantic search</text></g>
         <g class="node d4"><rect x="374" y="268" width="178" height="66" rx="16" fill="url(#card)" stroke="#4fc1c6" stroke-opacity=".7"/>
           <circle cx="408" cy="301" r="18" fill="#4fc1c6" fill-opacity=".16"/>
           <path d="M411 290l-9 13h7l-3 10 10-14h-7z" fill="#8fe3e6"/>
-          <text x="436" y="298" font-weight="700" font-size="16" fill="#eef1ff">FastAPI</text><text x="436" y="317" font-family="Red Hat Text, sans-serif" font-size="12" fill="#9aa3c8">AI services</text></g>
+          <text x="436" y="298" font-weight="700" font-size="16" fill="#f4f4f5">FastAPI</text><text x="436" y="317" font-family="Red Hat Text, sans-serif" font-size="12" fill="#a1a1aa">AI services</text></g>
         <g class="node d5"><rect x="160" y="384" width="240" height="70" rx="18" fill="url(#java)"/>
           <rect x="160" y="384" width="240" height="35" rx="18" fill="#fff" fill-opacity=".12"/>
           <circle cx="198" cy="419" r="19" fill="#000" fill-opacity=".14"/>
@@ -303,7 +303,7 @@ nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
 @media(max-width:560px){.tl-row,.tl-axis{grid-template-columns:96px minmax(0,1fr)}}
 .jobs{display:grid;gap:18px}
 .job{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(16px,3vw,36px)}
-.job{transition:border-color .2s,box-shadow .2s}.job:hover{border-color:#3a4170;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.job{transition:border-color .2s,box-shadow .2s}.job:hover{border-color:#3f3f48;box-shadow:0 20px 50px rgba(0,0,0,.45)}
 .job .co{font:800 22px "Red Hat Display",sans-serif;display:flex;align-items:center;gap:10px}
 .job .co i{width:12px;height:12px;border-radius:50%;flex:none}
 .job .meta{color:var(--soft);font-size:15px;margin-top:6px}
@@ -313,7 +313,7 @@ nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
 .job ul{margin:0 0 14px;padding-left:20px;display:grid;gap:6px}
 .job h3{font-size:15px;color:var(--teal);margin:14px 0 8px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.tags span{font-size:13px;padding:4px 10px;border-radius:99px;background:rgba(59,79,216,.22);border:1px solid #33429a}
+.tags span{font-size:13px;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid #3a3a44}
 @media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="experience" class="band"><div class="wrap">
@@ -329,7 +329,7 @@ nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
 .sk h3{font-size:19px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
 .sk h3 i{width:14px;height:14px;border-radius:4px}
 .top{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-.top{gap:8px!important}.top span{font:700 14px "Red Hat Display",sans-serif;padding:6px 12px;border-radius:8px;background:rgba(167,139,250,.14);border:1px solid var(--acc);color:#d9ccff}
+.top{gap:8px!important}.top span{font:700 14px "Red Hat Display",sans-serif;padding:6px 12px;border-radius:8px;background:rgba(255,173,92,.14);border:1px solid var(--acc);color:#ffe1c2}
 .lbl{color:var(--soft);font-size:15px;margin:0 0 10px}
 </style>
 <section id="skills" class="band"><div class="wrap">
@@ -360,7 +360,7 @@ nav .book svg{width:16px;height:16px}nav .book:hover{filter:brightness(1.1)}
 </div></section>
 
 <style>
-#contact{background:linear-gradient(160deg,rgba(76,99,255,.22),transparent 70%)}
+#contact{background:linear-gradient(160deg,rgba(255,150,60,.22),transparent 70%)}
 #contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
 #contact h2{font-size:clamp(34px,5vw,52px);margin-bottom:14px}
 #contact .lead{margin-bottom:24px}
@@ -409,12 +409,12 @@ footer{background:#000;color:var(--soft);font-size:14px;padding:24px max(5vw,16p
 
 <script>
 {
-const C={moo:'#4fc1c6',c1:'#e8452c',sn:'#a78bfa',op:'#4c63ff',fk:'#f89820'};
+const C={moo:'#4fc1c6',c1:'#e8452c',sn:'#ffad5c',op:'#3b82f6',fk:'#f89820'};
 const steps=[
   ['#f89820','2018','Java Developer','Flipkart: Java development on a large-scale e-commerce platform.',[['#f89820',100]]],
   ['#f89820','2020','Java Full Stack Developer','Optum: Spring Boot microservices, REST APIs, React SPAs, SQL and NoSQL, MFA and encryption.',[['#f89820',100]]],
-  ['#f8b04a','2023','Full Stack Developer','SharkNinja: APIs and business logic over POS, pricing and inventory data for forecasting.',[['#f89820',70],['#4c63ff',30]]],
-  ['#4c63ff','2025','Full Stack AI Engineer','Capital One: Java, Spring Boot and Kafka services alongside Python and machine learning for anomaly detection.',[['#f89820',50],['#4c63ff',35],['#4fc1c6',15]]],
+  ['#f8b04a','2023','Full Stack Developer','SharkNinja: APIs and business logic over POS, pricing and inventory data for forecasting.',[['#f89820',70],['#3b82f6',30]]],
+  ['#3b82f6','2025','Full Stack AI Engineer','Capital One: Java, Spring Boot and Kafka services alongside Python and machine learning for anomaly detection.',[['#f89820',50],['#3b82f6',35],['#4fc1c6',15]]],
   ['#4fc1c6','2026','Generative AI Engineer','Mutual of Omaha: LLM content assistance and AI asset enrichment, plus Python, FastAPI, RAG and agents.',[['#f89820',35],['#4fc1c6',65]]]
 ];
 document.getElementById('steps').innerHTML=steps.map(([c,y,h,p,m])=>`<div class="step" style="--c:${c}"><div class="y">${y}</div><h3>${h}</h3><p>${p}</p><div class="mix" aria-hidden="true">${m.map(([mc,w])=>`<i style="background:${mc};width:${w}%"></i>`).join('')}</div></div>`).join('');
@@ -460,14 +460,14 @@ document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job"><div
 const sk=[
   ['Java full stack (core)','#f89820',['Java','Spring Boot','Microservices','REST APIs','Kafka','Event-driven architecture','React','Vue.js','TypeScript','JavaScript','PHP / Laravel','Node.js','Express']],
   ['Python & Gen AI','#4fc1c6',['Python','FastAPI','LLMs','RAG','AI Agents','LangChain','LangGraph','MCP','OpenAI','Azure OpenAI','Vector Databases','Prompt Engineering']],
-  ['Microsoft AI platform','#a78bfa',['Copilot Studio','Power Platform','Agent Framework']],
-  ['Data','#9aa6e8',['SQL','PostgreSQL','MySQL','Oracle','MongoDB','Redis','DynamoDB','Cassandra','Vector DBs']],
+  ['Microsoft AI platform','#ffad5c',['Copilot Studio','Power Platform','Agent Framework']],
+  ['Data','#9ca3af',['SQL','PostgreSQL','MySQL','Oracle','MongoDB','Redis','DynamoDB','Cassandra','Vector DBs']],
   ['Cloud & DevOps','#4fc1c6',['AWS','Azure','GCP','Serverless','Docker','Kubernetes','CI/CD']]
 ];
 document.getElementById('skills-grid').innerHTML=sk.map(([h,c,l])=>`<div class="sk"><h3><i style="background:${c}"></i>${h}</h3><div class="tags">${l.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
 
 const badge=c=>`<svg viewBox="0 0 48 48"><circle cx="24" cy="20" r="15" fill="${c}"/><path d="M15 32l-4 12 8-4 5 6 2-12M33 32l4 12-8-4-5 6-2-12" fill="${c}" opacity=".7"/><path d="M17 20l5 5 9-10" stroke="#0b1433" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-const certs=[['AWS Certified DevOps Engineer – Professional','Amazon Web Services','#a78bfa'],['AWS Certified Solutions Architect','Amazon Web Services','#4fc1c6'],['Meta Front-End Developer – Professional','Meta','#3b4fd8']];
+const certs=[['AWS Certified DevOps Engineer – Professional','Amazon Web Services','#ffad5c'],['AWS Certified Solutions Architect','Amazon Web Services','#4fc1c6'],['Meta Front-End Developer – Professional','Meta','#3b82f6']];
 document.getElementById('certlist').innerHTML=certs.map(([n,i,c])=>`<div class="cert">${badge(c)}<div><strong>${n}</strong><span>${i}</span></div></div>`).join('');
 
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
@@ -483,7 +483,7 @@ document.querySelectorAll('.job,.sk,.cert,.bring li,.cc').forEach(el=>{
 /* neural-network background */
 const cv=document.getElementById('net'),cx=cv.getContext('2d');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const cols=['167,139,250','79,193,198','248,152,32'];
+const cols=['255,173,92','79,193,198','248,152,32'];
 let W=0,H=0,dpr=1,pts=[],mouse={x:-9999,y:-9999},raf=0;
 function size(){
   dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
@@ -503,7 +503,7 @@ function frame(){
     for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
       if(d<L){cx.strokeStyle=`rgba(${a.c},${(1-d/L)*.28})`;cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
     const md=Math.hypot(a.x-mouse.x,a.y-mouse.y);
-    if(md<180){cx.strokeStyle=`rgba(167,139,250,${(1-md/180)*.45})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(mouse.x,mouse.y);cx.stroke()}
+    if(md<180){cx.strokeStyle=`rgba(255,173,92,${(1-md/180)*.45})`;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(mouse.x,mouse.y);cx.stroke()}
   }
   for(const p of pts){cx.fillStyle=`rgba(${p.c},.85)`;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill()}
   if(!still&&!document.hidden)raf=requestAnimationFrame(frame);
